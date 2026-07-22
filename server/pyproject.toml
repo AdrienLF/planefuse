@@ -7,7 +7,7 @@ dependencies = [
   "planefuse",
   "fastapi>=0.115",
   "uvicorn>=0.30",
-  "websockets>=13",
+  "websockets>=16.1.1",
   "platformdirs>=4.0",
   "pillow>=12.3",
 ]
