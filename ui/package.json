@@ -18,7 +18,7 @@
     "test:e2e:mps": "PLANEFUSE_E2E_DEVICE=mps playwright test"
   },
   "devDependencies": {
-    "@fontsource/archivo": "^5.0.0",
+    "@fontsource/archivo": "^5.3.0",
     "@fontsource/ibm-plex-mono": "^5.0.0",
     "@playwright/test": "^1.61.1",
     "@sveltejs/adapter-static": "^3.0.10",
