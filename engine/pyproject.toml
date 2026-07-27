@@ -9,7 +9,7 @@ dependencies = [
   "tifffile>=2024.8.30",
   "imagecodecs>=2024.6.1",
   "pillow>=12.3",
-  "opencv-python-headless>=4.10,<5",
+  "opencv-python-headless>=5.0.0.93,<6",
   "typer>=0.12",
   "psutil>=6.0",
 ]
