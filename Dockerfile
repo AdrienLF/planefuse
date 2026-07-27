@@ -15,7 +15,7 @@ COPY ui/ ./
 RUN npm run build
 
 # --- CPU target: small image on python:3.12-slim ---
-FROM python:3.12.11-slim-bookworm AS cpu
+FROM python:3.14.6-slim-bookworm AS cpu
 COPY --from=ghcr.io/astral-sh/uv:0.11.28 /uv /uvx /bin/
 ENV UV_LINK_MODE=copy UV_COMPILE_BYTECODE=1 UV_HTTP_TIMEOUT=300
 WORKDIR /app
