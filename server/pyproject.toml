@@ -8,7 +8,7 @@ dependencies = [
   "fastapi>=0.115",
   "uvicorn>=0.30",
   "websockets>=13",
-  "platformdirs>=4.0",
+  "platformdirs>=4.11.0",
   "pillow>=12.3",
 ]
 
