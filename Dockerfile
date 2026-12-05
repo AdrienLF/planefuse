@@ -4,7 +4,7 @@
 # Apple-silicon users run natively via uv.
 
 # --- UI build: produces the static SPA into the server package's static dir ---
-FROM node:22.23.1-slim AS ui
+FROM node:26.5.0-slim AS ui
 WORKDIR /app/ui
 COPY ui/package.json ui/package-lock.json ./
 # --fetch-retries guards against npm silently skipping an optional native dep
